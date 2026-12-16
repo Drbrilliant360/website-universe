@@ -1,0 +1,15 @@
+{
+  "name": "website-universe",
+  "owner": { "name": "website-universe contributors" },
+  "metadata": { "description": "Skills for designing and building distinctive, well-behaved websites.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "website-universe",
+      "source": "./",
+      "description": "Design and build distinctive websites and web apps of any type without generic AI slop, ending in a 10-point UX quality gate.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "website-universe",
+  "description": "Design and build distinctive websites and web apps of any type without generic AI slop: identifies the site type, picks components, motion and tools, uses Hugeicons and a Coolors-style palette method, and finishes with a 10-point UX quality gate.",
+  "version": "1.0.0",
+  "author": { "name": "website-universe contributors" },
+  "license": "MIT",
+  "keywords": ["web-design", "ui", "ux", "frontend", "landing-page", "animation", "design-system", "accessibility"]
+}
