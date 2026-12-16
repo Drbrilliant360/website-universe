@@ -18,7 +18,7 @@ The design guidance is paraphrased from widely read UI/UX books (Refactoring UI,
 ### Claude Code (plugin marketplace)
 
 ```bash
-/plugin marketplace add YOUR_GITHUB_USERNAME/website-universe
+/plugin marketplace add Drbrilliant360/website-universe
 ```
 
 ```bash
@@ -31,7 +31,7 @@ Copy `skills/website-universe` into `~/.claude/skills/` (all projects) or `.clau
 
 ### claude.ai and the Claude desktop app
 
-Download `website-universe.skill` from the Releases page and upload it where you manage skills.
+Download `website-universe.skill` from this repository and upload it where you manage skills.
 
 ### Other agents
 
